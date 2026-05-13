@@ -1,0 +1,12 @@
+
+--- Registros da Clinica ---
+
+** 2 Pacientes Registrados:**
+- Paciente: Maria da Silva, ID: P001
+- Paciente: Carlos Santos, ID: P002
+
+** 2 Consultas Registradas:**
+Consulta em 2025-11-15 10:00 com Paciente: Maria da Silva
+   - Medicamentos Prescritos: Ibuprofeno 400mg, Repouso por 2 dias
+Consulta em 2025-11-15 11:30 com Paciente: Carlos Santos
+----------------------------

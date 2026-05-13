@@ -1,0 +1,1 @@
+print("Essa questão é igual a anterior professor.")
